@@ -1,0 +1,134 @@
+.heroSection {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background: rgba(8, 12, 32, 0.65);
+  border: 1px solid rgba(94, 240, 255, 0.25);
+  box-shadow: 0 20px 60px rgba(5, 20, 45, 0.45);
+}
+
+.tag {
+  font-size: 0.85rem;
+  letter-spacing: 0.4rem;
+  color: #5ef0ff;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+
+.heroLead {
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.heroList {
+  display: flex;
+  gap: 1rem;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.heroList li {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid rgba(94, 240, 255, 0.3);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  letter-spacing: 0.1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.controlCard {
+  background: rgba(9, 18, 38, 0.9);
+  border: 1px solid rgba(255, 103, 231, 0.3);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.controlCard h2 {
+  margin: 0 0 0.4rem;
+}
+
+.controlCard p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.controlCard button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(120deg, #5ef0ff, #ff67e7);
+  color: #050512;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.controlCard button:disabled {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.5);
+  cursor: not-allowed;
+}
+
+.controlCard button:not(:disabled):hover {
+  transform: translateY(-2px) scale(1.01);
+}
+
+.operatorGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+
+.operatorCard,
+.operatorActive {
+  position: relative;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.operatorCard input,
+.operatorActive input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.operatorCard span,
+.operatorActive span {
+  z-index: 1;
+}
+
+.operatorActive {
+  border-color: rgba(94, 240, 255, 0.9);
+  box-shadow: 0 0 20px rgba(94, 240, 255, 0.35);
+}
+
+@media (min-width: 992px) {
+  .heroSection {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .controlCard {
+    max-width: 360px;
+  }
+}

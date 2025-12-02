@@ -1,0 +1,107 @@
+.mazeSection {
+  background: rgba(7, 13, 29, 0.8);
+  border: 1px solid rgba(94, 240, 255, 0.2);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.4rem;
+  color: rgba(94, 240, 255, 0.8);
+  margin: 0 0 0.4rem;
+  font-size: 0.75rem;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+}
+
+.hint {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.mazeBoard {
+  position: relative;
+  width: 100%;
+  padding-bottom: 100%;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(circle at top, rgba(94, 240, 255, 0.15), transparent 70%),
+    rgba(3, 6, 18, 0.9);
+  overflow: hidden;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  gap: 2px;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.cell {
+  border-radius: 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.wall {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.path {
+  background: rgba(94, 240, 255, 0.12);
+  border: 1px solid rgba(94, 240, 255, 0.15);
+}
+
+.start {
+  background: rgba(94, 240, 255, 0.25);
+  border: 1px solid rgba(94, 240, 255, 0.8);
+}
+
+.goal {
+  background: rgba(255, 103, 231, 0.3);
+  border: 1px solid rgba(255, 103, 231, 0.8);
+}
+
+.gateLocked {
+  background: rgba(255, 181, 99, 0.25);
+  border: 1px solid rgba(255, 181, 99, 0.9);
+}
+
+.gateUnlocked {
+  background: rgba(110, 255, 149, 0.25);
+  border: 1px solid rgba(110, 255, 149, 0.9);
+}
+
+.player {
+  position: absolute;
+  border-radius: 0.8rem;
+  background: linear-gradient(135deg, #5ef0ff, #ff67e7);
+  box-shadow: 0 10px 25px rgba(94, 240, 255, 0.4);
+  mix-blend-mode: screen;
+}
+
+@media (max-width: 768px) {
+  .mazeSection {
+    padding: 1.25rem;
+  }
+}
